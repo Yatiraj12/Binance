@@ -1,3 +1,12 @@
+## Demo Output
+
+Example successful execution:
+
+- MARKET order executed
+- LIMIT order executed
+- Logs generated in logs/app.log
+
+
 # Trading Bot - Binance Futures Testnet
 
 ## Setup
