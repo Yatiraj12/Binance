@@ -1,0 +1,6 @@
+2026-04-15 16:27:29,108 | INFO | Binance TESTNET client initialized successfully
+2026-04-15 16:27:29,110 | INFO | Placing MARKET order: BTCUSDT BUY 0.01
+2026-04-15 16:27:29,111 | INFO | Mock Order Response: {'orderId': 95259, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 70000}
+2026-04-15 16:27:44,982 | INFO | Binance TESTNET client initialized successfully
+2026-04-15 16:27:44,986 | INFO | Placing LIMIT order: BTCUSDT SELL 0.01
+2026-04-15 16:27:44,987 | INFO | Mock Order Response: {'orderId': 10693, 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 30000.0}
